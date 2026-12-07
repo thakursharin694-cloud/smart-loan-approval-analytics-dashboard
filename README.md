@@ -69,9 +69,55 @@ The model evaluates multiple applicant-related parameters:
 9. Loan Approval Prediction
 10. Dashboard Development
 
-## 📸 Dashboard Preview
+## 📸 Project Screenshots
 
-![Smart Loan Approval Dashboard](dashboard2.png)
+### 1. Main Dashboard
+
+Overview of the Smart Loan Approval Analytics Dashboard, including model accuracy, total applications, approval rate and algorithm information.
+
+<img src="dashboard.png" width="100%" alt="Main Dashboard">
+
+---
+
+### 2. Customer Information & Application Summary
+
+Interactive form for entering applicant details and reviewing financial information.
+
+<img src="dashboard2.png" width="100%" alt="Customer Information Dashboard">
+
+---
+
+### 3. Loan Approval Prediction
+
+Decision engine displaying the loan approval probability and rejection risk assessment.
+
+<img src="load%20rejected%20.png" width="100%" alt="Loan Rejection Result">
+
+---
+
+### 4. Loan Approval Result
+
+Displays the approval status, risk category, approval confidence and key factors.
+
+<img src="loanapproved.png" width="100%" alt="Loan Approved Result">
+
+---
+
+### 5. Loan Approval Celebration
+
+Celebration animation displayed after a successful loan approval prediction.
+
+<img src="loanapprovecelebration.png" width="100%" alt="Loan Approval Celebration">
+
+---
+
+### 6. Application Interface
+
+Complete application interface with customer inputs, loan details and application controls.
+
+<img src="smdashboard3.png" width="100%" alt="Application Interface">
+
+---
 
 ## ⚙️ Installation and Setup
 
